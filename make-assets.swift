@@ -140,6 +140,9 @@ render(1920, 1080, opaque: true, to: "telly-lg/webos/splash.png") { ctx in
     drawMark(ctx, cx: 960, cy: 540, width: 520, bar: true)
 }
 
+// ---- Samsung TV: the Smart Hub tile (512×423) ----
+tile(512, 423, markWidth: 300, to: "telly-lg/tizen/icon.png")
+
 // ---- Fire TV: banner tiles, the launcher icon (white on transparent; Fire OS adds its tile) and the splash ----
 tile(320, 180, markWidth: 196, to: "telly-android/app/src/main/res/drawable-xhdpi/aab_telly_banner.png")
 tile(480, 270, markWidth: 294, to: "telly-android/app/src/main/res/drawable-xxhdpi/aab_telly_banner.png")

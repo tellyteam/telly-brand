@@ -21,7 +21,7 @@ swift telly-brand/make-assets.swift
 |---|---|
 | [telly-android](https://github.com/tellyteam/telly-android) | Launcher icons, Fire TV and Android TV banners, the splash wordmark |
 | [telly-apple](https://github.com/tellyteam/telly-apple) | The iPad icon and every size of the Mac icon |
-| [telly-lg](https://github.com/tellyteam/telly-lg) | The LG TV icons and splash |
+| [telly-lg](https://github.com/tellyteam/telly-lg) | The LG TV icons and splash, and the Samsung TV icon |
 
 The apps also draw the wordmark itself as a vector, copied from `telly-wordmark.svg`: an Android
 vector drawable (`telly_wordmark.xml`), the iPad and Mac asset catalog's `Wordmark` image, and the
